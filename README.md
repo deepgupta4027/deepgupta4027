@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-- 💼 **Data Engineering Intern @ Bajaj Life**
+- 💼 **Senior Executive - Data Engineer @ Bajaj Life Insurance Limited, Pune**
 - 🌬️ Developing **Apache Airflow DAGs** to automate scheduled data pipelines
 - 🔥 Developing scalable **ETL Pipelines** using **PySpark**
 - ⚡ Migrating **Oracle PL/SQL** procedures into distributed PySpark workflows
